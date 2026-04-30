@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1001344968788",
+    "project_id": "my-awesome-project-254",
+    "storage_bucket": "my-awesome-project-254.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001344968788:android:7074e88c398284bb08e5c1",
+        "android_client_info": {
+          "package_name": "com.quincy.mykura"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVVfByw5M0eIYaVFVlvq-qD18zj2G__yw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
